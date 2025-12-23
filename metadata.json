@@ -1,0 +1,9 @@
+
+{
+  "name": "BeastByte AI",
+  "description": "A high-performance tactical nutrition application that uses computer vision and Google Gemini 3 Pro to analyze food, optimize performance, and provide elite AI coaching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

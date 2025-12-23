@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.beastbyte.ai",
+  "appName": "BeastByte AI",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
